@@ -1,0 +1,7 @@
+# Optional: voice input and spoken answers. NEXUS works fine without these.
+# sounddevice needs the PortAudio library, which can fail to install on some PCs.
+SpeechRecognition
+sounddevice
+pyttsx3
+# Optional offline voice:
+# vosk

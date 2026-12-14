@@ -1,13 +1,8 @@
+# Core packages - everything needed to run NEXUS (voice is optional, see requirements-voice.txt)
 customtkinter>=5.2.2
-sympy
-numpy
-matplotlib
-pillow
-reportlab
-openpyxl
-pandas
-SpeechRecognition
-sounddevice
-pyttsx3
-# optional, only for offline voice:
-# vosk
+sympy>=1.12
+numpy>=1.26
+matplotlib>=3.8
+pillow>=10.0
+reportlab>=4.0
+openpyxl>=3.1
