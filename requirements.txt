@@ -1,0 +1,13 @@
+customtkinter>=5.2.2
+sympy
+numpy
+matplotlib
+pillow
+reportlab
+openpyxl
+pandas
+SpeechRecognition
+sounddevice
+pyttsx3
+# optional, only for offline voice:
+# vosk
